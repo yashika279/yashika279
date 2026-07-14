@@ -54,6 +54,9 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 - **PostgreSQL Index Types Explained with Real Rails Examples**
   - https://railswithyashika.hashnode.dev/postgresql-index-types-explained-with-real-rails-examples
 
+- **Understanding Database Locking in Rails & PostgreSQL (Part 1)**
+  - https://railswithyashika.hashnode.dev/understanding-database-locking-in-rails-postgresql-part-1
+
 ---
 
 ## 💼 Technical Skills
