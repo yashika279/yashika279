@@ -81,7 +81,7 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 
 ### Testing
 - RSpec
-- 
+  
 ### Frontend
 - Hotwire
 - Turbo
