@@ -56,6 +56,9 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 
 - **Understanding Database Locking in Rails & PostgreSQL (Part 1)**
   - https://railswithyashika.hashnode.dev/understanding-database-locking-in-rails-postgresql-part-1
+ 
+- **Understanding Pessimistc Locking in rails (Part 2)**
+  - https://railswithyashika.hashnode.dev/part-2-pessimistic-locking-in-rails-preventing-race-conditions-in-production
 
 ---
 
