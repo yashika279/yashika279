@@ -59,6 +59,8 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
  
 - **Understanding Pessimistc Locking in rails (Part 2)**
   - https://railswithyashika.hashnode.dev/part-2-pessimistic-locking-in-rails-preventing-race-conditions-in-production
+- **Understanding Optimistic Locking in rails (Part 3)**
+  - https://railswithyashika.hashnode.dev/part-3-optimistic-locking-in-rails-preventing-lost-updates-without-blocking-users
 
 ---
 
