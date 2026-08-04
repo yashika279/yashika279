@@ -61,6 +61,8 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
   - https://railswithyashika.hashnode.dev/part-2-pessimistic-locking-in-rails-preventing-race-conditions-in-production
 - **Understanding Optimistic Locking in rails (Part 3)**
   - https://railswithyashika.hashnode.dev/part-3-optimistic-locking-in-rails-preventing-lost-updates-without-blocking-users
+- **What Is Ponytail? The AI Coding Companion Explained**
+  - https://railswithyashika.hashnode.dev/what-is-ponytail-a-beginner-s-guide-to-the-ai-coding-companion-everyone-is-talking-about
 
 ---
 
