@@ -115,14 +115,14 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 
 ---
 
-## 📝 Recent Articles
 
-- 📌 Rails Performance Optimization: Fixing N+1 Queries
-- 📌 PostgreSQL Concurrent Indexes in Rails
-- 📌 Understanding Database Indexes
-- 📌 PostgreSQL Index Types Explained
+## 📝 Latest Technical Blogs
 
-➡️ Read more at: **https://railswithyashika.hashnode.dev**
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+➡️ [Read all my articles on Hashnode](https://railswithyashika.hashnode.dev/)
+
 
 ---
 
