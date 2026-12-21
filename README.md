@@ -119,6 +119,7 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 ## 📝 Latest Technical Blogs
 
 <!-- BLOG-POST-LIST:START -->
+- [Meet Rattle: Anthropic's New Programming Language That Wants to Prove Your Code Is Correct](https://railswithyashika.hashnode.dev/meet-rattle-anthropic-s-new-programming-language-that-wants-to-prove-your-code-is-correct)
 - [Amazon Ergo: Is Amazon Building the Next Big AI Coding Model?](https://railswithyashika.hashnode.dev/amazon-ergo-is-amazon-building-the-next-big-ai-coding-model)
 - [Are Our Coding Tools Getting So Good That They Feel Like They're Reading Our Minds?](https://railswithyashika.hashnode.dev/are-our-coding-tools-getting-so-good-that-they-feel-like-they-re-reading-our-minds)
 - [Rate Limiting in Rails 8.1: Protect Your APIs Without Rack::Attack](https://railswithyashika.hashnode.dev/rate-limiting-in-rails-8-1-protect-your-apis-without-rack-attack)
@@ -128,7 +129,6 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 - [Your Rails Transaction Rolled Back. What Happened to the API Call, Email, or Job?](https://railswithyashika.hashnode.dev/your-rails-transaction-rolled-back-what-happened-to-the-api-call-email-or-job)
 - [OmniMemory Explained: Giving AI Coding Agents Persistent, Git-Aware Memory](https://railswithyashika.hashnode.dev/omnimemory-explained-giving-ai-coding-agents-persistent-git-aware-memory)
 - [Monolith vs Microservices: Architecture, Trade-offs, and How to Choose](https://railswithyashika.hashnode.dev/monolith-vs-microservices-architecture-trade-offs-and-how-to-choose)
-- [What Is Vibe Coding? Benefits, Risks, and Best Practices for AI-Assisted Development](https://railswithyashika.hashnode.dev/what-is-vibe-coding-benefits-risks-and-best-practices-for-ai-assisted-development)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read all my articles on Hashnode](https://railswithyashika.hashnode.dev/)
