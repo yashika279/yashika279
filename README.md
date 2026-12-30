@@ -119,6 +119,7 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 ## 📝 Latest Technical Blogs
 
 <!-- BLOG-POST-LIST:START -->
+- [Kiro AI: Is This the Next Step in AI-Powered Software Development?](https://railswithyashika.hashnode.dev/kiro-ai-is-this-the-next-step-in-ai-powered-software-development)
 - [Meet Rattle: Anthropic's New Programming Language That Wants to Prove Your Code Is Correct](https://railswithyashika.hashnode.dev/meet-rattle-anthropic-s-new-programming-language-that-wants-to-prove-your-code-is-correct)
 - [Amazon Ergo: Is Amazon Building the Next Big AI Coding Model?](https://railswithyashika.hashnode.dev/amazon-ergo-is-amazon-building-the-next-big-ai-coding-model)
 - [Are Our Coding Tools Getting So Good That They Feel Like They're Reading Our Minds?](https://railswithyashika.hashnode.dev/are-our-coding-tools-getting-so-good-that-they-feel-like-they-re-reading-our-minds)
@@ -128,7 +129,6 @@ Ruby on Rails Developer with **5+ years of experience** building scalable web ap
 - [Git Merge vs Rebase: What Actually Happens to Your Commit History?](https://railswithyashika.hashnode.dev/git-merge-vs-rebase-what-actually-happens-to-your-commit-history)
 - [Your Rails Transaction Rolled Back. What Happened to the API Call, Email, or Job?](https://railswithyashika.hashnode.dev/your-rails-transaction-rolled-back-what-happened-to-the-api-call-email-or-job)
 - [OmniMemory Explained: Giving AI Coding Agents Persistent, Git-Aware Memory](https://railswithyashika.hashnode.dev/omnimemory-explained-giving-ai-coding-agents-persistent-git-aware-memory)
-- [Monolith vs Microservices: Architecture, Trade-offs, and How to Choose](https://railswithyashika.hashnode.dev/monolith-vs-microservices-architecture-trade-offs-and-how-to-choose)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read all my articles on Hashnode](https://railswithyashika.hashnode.dev/)
